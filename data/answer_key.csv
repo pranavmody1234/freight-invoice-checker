@@ -1,0 +1,51 @@
+file,invoice_number,carrier,invoice_date,origin,destination,weight_lb,base,fuel,fees,total,is_scan,planted_error,overcharge
+invoice_001.pdf,BSL-20260,Bluestem Logistics,2026-07-12,"Kansas City, MO","Omaha, NE",2001,460.76,96.76,"{""detention"": ""90.00"", ""liftgate"": ""85.00""}",732.52,True,none,0.00
+invoice_002.pdf,BSL-20272,Bluestem Logistics,2026-09-22,"Dallas, TX","Houston, TX",6598,605.97,109.70,{},715.67,False,wrong_base_rate,83.58
+invoice_003.pdf,RMT-20279,Red Mesa Transport,2026-08-24,"Dallas, TX","Houston, TX",514,329.53,74.97,{},449.50,True,bad_total,45.00
+invoice_004.pdf,IWC-20281,Ironwood Carriers,2026-08-18,"Chicago, IL","Kansas City, MO",470,309.20,59.52,"{""residential"": ""55.00""}",423.72,False,none,0.00
+invoice_005.pdf,PSF-20291,Prairie Star Freight,2026-07-11,"Kansas City, MO","Denver, CO",589,563.80,104.30,"{""liftgate"": ""75.00""}",743.10,False,none,0.00
+invoice_006.pdf,IWC-20295,Ironwood Carriers,2026-09-23,"Kansas City, MO","Des Moines, IA",1943,300.73,57.89,{},358.62,False,none,0.00
+invoice_007.pdf,BSL-20305,Bluestem Logistics,2026-09-20,"Chicago, IL","Kansas City, MO",131,284.46,74.08,"{""detention"": ""90.00""}",448.54,False,wrong_fuel,14.34
+invoice_008.pdf,IWC-20313,Ironwood Carriers,2026-09-20,"Kansas City, MO","Omaha, NE",1873,293.59,56.52,"{""residential"": ""55.00""}",405.11,False,none,0.00
+invoice_009.pdf,BSL-20321,Bluestem Logistics,2026-09-27,"Tulsa, OK","Kansas City, MO",5787,556.01,116.76,"{""detention"": ""90.00""}",762.77,False,none,0.00
+invoice_010.pdf,BSL-20325,Bluestem Logistics,2026-07-09,"Kansas City, MO","Denver, CO",96,321.17,67.45,"{""detention"": ""90.00""}",478.62,False,none,0.00
+invoice_011.pdf,BSL-20335,Bluestem Logistics,2026-08-28,"Kansas City, MO","Des Moines, IA",7370,471.97,99.11,"{""detention"": ""90.00""}",761.08,False,bad_total,100.00
+invoice_012.pdf,BSL-20341,Bluestem Logistics,2026-08-21,"Chicago, IL","Kansas City, MO",367,284.46,59.74,"{""detention"": ""90.00"", ""liftgate"": ""85.00""}",519.20,False,none,0.00
+invoice_013.pdf,IWC-20350,Ironwood Carriers,2026-07-15,"Dallas, TX","Houston, TX",126,195.80,37.69,"{""detention"": ""95.00""}",328.49,True,unapproved_fee,95.00
+invoice_014.pdf,BSL-20355,Bluestem Logistics,2026-08-29,"Kansas City, MO","Omaha, NE",2521,460.76,96.76,"{""detention"": ""90.00""}",647.52,False,none,0.00
+invoice_015.pdf,IWC-20358,Ironwood Carriers,2026-08-07,"Tulsa, OK","Kansas City, MO",138,208.40,58.17,"{""inside_delivery"": ""110.00"", ""residential"": ""55.00""}",431.57,False,wrong_fuel,18.05
+invoice_016.pdf,RMT-20371,Red Mesa Transport,2026-09-19,"Kansas City, MO","Omaha, NE",2000,290.65,66.12,"{""detention"": ""80.00"", ""inside_delivery"": ""95.00""}",531.77,False,none,0.00
+invoice_017.pdf,IWC-20376,Ironwood Carriers,2026-10-08,"Tulsa, OK","Kansas City, MO",5064,604.36,116.34,{},720.70,True,none,0.00
+invoice_018.pdf,PSF-20380,Prairie Star Freight,2026-07-08,"Kansas City, MO","Des Moines, IA",730,285.69,52.85,"{""residential"": ""60.00""}",398.54,False,none,0.00
+invoice_019.pdf,BSL-20392,Bluestem Logistics,2026-09-07,"Kansas City, MO","Des Moines, IA",500,162.75,34.18,{},196.93,False,none,0.00
+invoice_020.pdf,BSL-20395,Bluestem Logistics,2026-09-06,"Kansas City, MO","Omaha, NE",6504,460.76,131.59,{},592.35,False,wrong_fuel,34.83
+invoice_021.pdf,RMT-20405,Red Mesa Transport,2026-08-09,"Dallas, TX","Houston, TX",7652,562.14,127.89,{},690.03,False,none,0.00
+invoice_022.pdf,RMT-20408,Red Mesa Transport,2026-07-29,"Kansas City, MO","Denver, CO",1425,587.54,133.67,{},721.21,False,none,0.00
+invoice_023.pdf,PSF-20414,Prairie Star Freight,2026-09-29,"Kansas City, MO","Denver, CO",197,368.13,61.36,"{""liftgate"": ""75.00"", ""residential"": ""60.00""}",564.49,False,wrong_base_rate,36.48
+invoice_024.pdf,PSF-20425,Prairie Star Freight,2026-07-31,"Dallas, TX","Houston, TX",249,186.01,34.41,{},220.42,False,none,0.00
+invoice_025.pdf,IWC-20376,Ironwood Carriers,2026-10-08,"Tulsa, OK","Kansas City, MO",5064,604.36,116.34,{},720.70,False,duplicate,720.70
+invoice_026.pdf,IWC-20434,Ironwood Carriers,2026-08-30,"Chicago, IL","Indianapolis, IN",450,172.70,33.24,"{""inside_delivery"": ""110.00"", ""residential"": ""55.00"", ""detention"": ""95.00""}",465.94,False,unapproved_fee,95.00
+invoice_027.pdf,RMT-20438,Red Mesa Transport,2026-08-29,"Dallas, TX","Houston, TX",500,193.84,44.10,"{""inside_delivery"": ""95.00"", ""liftgate"": ""80.00""}",412.94,False,unapproved_fee,80.00
+invoice_028.pdf,PSF-20443,Prairie Star Freight,2026-07-25,"Kansas City, MO","St. Louis, MO",253,190.00,35.15,{},225.15,True,none,0.00
+invoice_029.pdf,BSL-20450,Bluestem Logistics,2026-10-20,"Tulsa, OK","Kansas City, MO",501,325.94,68.45,"{""detention"": ""90.00""}",484.39,False,none,0.00
+invoice_030.pdf,PSF-20462,Prairie Star Freight,2026-10-17,"Chicago, IL","Indianapolis, IN",2001,475.79,88.02,{},563.81,False,none,0.00
+invoice_031.pdf,BSL-20464,Bluestem Logistics,2026-08-18,"Kansas City, MO","Omaha, NE",938,270.10,56.72,"{""liftgate"": ""85.00""}",421.82,False,bad_total,10.00
+invoice_032.pdf,PSF-20475,Prairie Star Freight,2026-10-02,"Memphis, TN","Dallas, TX",1432,572.94,85.48,"{""residential"": ""60.00""}",718.42,False,wrong_base_rate,110.89
+invoice_033.pdf,RMT-20477,Red Mesa Transport,2026-07-07,"Kansas City, MO","Omaha, NE",109,170.97,38.90,"{""detention"": ""80.00"", ""inside_delivery"": ""95.00""}",384.87,False,none,0.00
+invoice_034.pdf,RMT-20484,Red Mesa Transport,2026-09-15,"Tulsa, OK","Kansas City, MO",9871,598.32,136.12,"{""detention"": ""80.00"", ""inside_delivery"": ""95.00""}",909.44,True,none,0.00
+invoice_035.pdf,PSF-20494,Prairie Star Freight,2026-09-23,"Dallas, TX","Houston, TX",501,316.22,58.50,"{""liftgate"": ""75.00"", ""residential"": ""60.00""}",509.72,True,none,0.00
+invoice_036.pdf,IWC-20500,Ironwood Carriers,2026-08-20,"Chicago, IL","Kansas City, MO",240,309.20,59.52,{},368.72,False,none,0.00
+invoice_037.pdf,BSL-20508,Bluestem Logistics,2026-09-18,"Chicago, IL","Kansas City, MO",649,483.59,101.55,{},685.14,True,bad_total,100.00
+invoice_038.pdf,PSF-20514,Prairie Star Freight,2026-10-21,"Kansas City, MO","St. Louis, MO",4173,551.00,101.94,{},652.94,False,none,0.00
+invoice_039.pdf,PSF-20524,Prairie Star Freight,2026-10-13,"Dallas, TX","Houston, TX",1398,316.22,58.50,"{""residential"": ""60.00"", ""liftgate"": ""75.00""}",509.72,False,none,0.00
+invoice_040.pdf,PSF-20380,Prairie Star Freight,2026-07-08,"Kansas City, MO","Des Moines, IA",730,285.69,52.85,"{""residential"": ""60.00""}",398.54,False,duplicate,398.54
+invoice_041.pdf,IWC-20528,Ironwood Carriers,2026-09-16,"Kansas City, MO","St. Louis, MO",134,200.00,38.50,"{""residential"": ""55.00"", ""inside_delivery"": ""110.00""}",403.50,False,none,0.00
+invoice_042.pdf,BSL-20539,Bluestem Logistics,2026-07-07,"Kansas City, MO","Denver, CO",215,321.17,82.29,"{""detention"": ""90.00"", ""liftgate"": ""85.00""}",578.46,False,wrong_fuel,14.84
+invoice_043.pdf,PSF-20545,Prairie Star Freight,2026-08-03,"Memphis, TN","Dallas, TX",2000,462.05,85.48,"{""detention"": ""95.00""}",642.53,False,unapproved_fee,95.00
+invoice_044.pdf,BSL-20547,Bluestem Logistics,2026-07-10,"Chicago, IL","Indianapolis, IN",6595,460.76,96.76,{},557.52,False,none,0.00
+invoice_045.pdf,BSL-20555,Bluestem Logistics,2026-07-06,"Tulsa, OK","Kansas City, MO",378,191.73,40.26,"{""liftgate"": ""85.00"", ""detention"": ""90.00""}",406.99,False,none,0.00
+invoice_046.pdf,IWC-20566,Ironwood Carriers,2026-07-14,"Kansas City, MO","Denver, CO",187,349.10,67.20,{},416.30,True,none,0.00
+invoice_047.pdf,PSF-20462,Prairie Star Freight,2026-10-17,"Chicago, IL","Indianapolis, IN",2001,475.79,88.02,{},563.81,False,duplicate,563.81
+invoice_048.pdf,RMT-20405,Red Mesa Transport,2026-08-09,"Dallas, TX","Houston, TX",7652,562.14,127.89,{},690.03,False,duplicate,690.03
+invoice_049.pdf,IWC-20574,Ironwood Carriers,2026-07-21,"Tulsa, OK","Kansas City, MO",817,410.96,68.20,{},479.16,True,wrong_base_rate,56.68
+invoice_050.pdf,BSL-20577,Bluestem Logistics,2026-07-21,"Memphis, TN","Dallas, TX",250,263.21,55.27,"{""liftgate"": ""85.00""}",403.48,False,none,0.00

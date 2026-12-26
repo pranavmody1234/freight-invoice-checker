@@ -1,0 +1,121 @@
+carrier,origin,destination,min_weight_lb,max_weight_lb,base_rate,fuel_pct
+Prairie Star Freight,"Dallas, TX","Kansas City, MO",1,500,309.70,18.5
+Prairie Star Freight,"Dallas, TX","Kansas City, MO",501,2000,526.49,18.5
+Prairie Star Freight,"Dallas, TX","Kansas City, MO",2001,10000,898.13,18.5
+Prairie Star Freight,"Kansas City, MO","St. Louis, MO",1,500,190.00,18.5
+Prairie Star Freight,"Kansas City, MO","St. Louis, MO",501,2000,323.00,18.5
+Prairie Star Freight,"Kansas City, MO","St. Louis, MO",2001,10000,551.00,18.5
+Prairie Star Freight,"Kansas City, MO","Omaha, NE",1,500,164.07,18.5
+Prairie Star Freight,"Kansas City, MO","Omaha, NE",501,2000,278.91,18.5
+Prairie Star Freight,"Kansas City, MO","Omaha, NE",2001,10000,475.79,18.5
+Prairie Star Freight,"Dallas, TX","Houston, TX",1,500,186.01,18.5
+Prairie Star Freight,"Dallas, TX","Houston, TX",501,2000,316.22,18.5
+Prairie Star Freight,"Dallas, TX","Houston, TX",2001,10000,539.43,18.5
+Prairie Star Freight,"Chicago, IL","Kansas City, MO",1,500,293.74,18.5
+Prairie Star Freight,"Chicago, IL","Kansas City, MO",501,2000,499.36,18.5
+Prairie Star Freight,"Chicago, IL","Kansas City, MO",2001,10000,851.85,18.5
+Prairie Star Freight,"Kansas City, MO","Denver, CO",1,500,331.65,18.5
+Prairie Star Freight,"Kansas City, MO","Denver, CO",501,2000,563.80,18.5
+Prairie Star Freight,"Kansas City, MO","Denver, CO",2001,10000,961.77,18.5
+Prairie Star Freight,"Memphis, TN","Dallas, TX",1,500,271.80,18.5
+Prairie Star Freight,"Memphis, TN","Dallas, TX",501,2000,462.05,18.5
+Prairie Star Freight,"Memphis, TN","Dallas, TX",2001,10000,788.21,18.5
+Prairie Star Freight,"Chicago, IL","Indianapolis, IN",1,500,164.07,18.5
+Prairie Star Freight,"Chicago, IL","Indianapolis, IN",501,2000,278.91,18.5
+Prairie Star Freight,"Chicago, IL","Indianapolis, IN",2001,10000,475.79,18.5
+Prairie Star Freight,"Tulsa, OK","Kansas City, MO",1,500,197.98,18.5
+Prairie Star Freight,"Tulsa, OK","Kansas City, MO",501,2000,336.57,18.5
+Prairie Star Freight,"Tulsa, OK","Kansas City, MO",2001,10000,574.14,18.5
+Prairie Star Freight,"Kansas City, MO","Des Moines, IA",1,500,168.06,18.5
+Prairie Star Freight,"Kansas City, MO","Des Moines, IA",501,2000,285.69,18.5
+Prairie Star Freight,"Kansas City, MO","Des Moines, IA",2001,10000,487.36,18.5
+Bluestem Logistics,"Dallas, TX","Kansas City, MO",1,500,299.92,21.0
+Bluestem Logistics,"Dallas, TX","Kansas City, MO",501,2000,509.86,21.0
+Bluestem Logistics,"Dallas, TX","Kansas City, MO",2001,10000,869.77,21.0
+Bluestem Logistics,"Kansas City, MO","St. Louis, MO",1,500,184.00,21.0
+Bluestem Logistics,"Kansas City, MO","St. Louis, MO",501,2000,312.80,21.0
+Bluestem Logistics,"Kansas City, MO","St. Louis, MO",2001,10000,533.60,21.0
+Bluestem Logistics,"Kansas City, MO","Omaha, NE",1,500,158.88,21.0
+Bluestem Logistics,"Kansas City, MO","Omaha, NE",501,2000,270.10,21.0
+Bluestem Logistics,"Kansas City, MO","Omaha, NE",2001,10000,460.76,21.0
+Bluestem Logistics,"Dallas, TX","Houston, TX",1,500,180.14,21.0
+Bluestem Logistics,"Dallas, TX","Houston, TX",501,2000,306.23,21.0
+Bluestem Logistics,"Dallas, TX","Houston, TX",2001,10000,522.39,21.0
+Bluestem Logistics,"Chicago, IL","Kansas City, MO",1,500,284.46,21.0
+Bluestem Logistics,"Chicago, IL","Kansas City, MO",501,2000,483.59,21.0
+Bluestem Logistics,"Chicago, IL","Kansas City, MO",2001,10000,824.95,21.0
+Bluestem Logistics,"Kansas City, MO","Denver, CO",1,500,321.17,21.0
+Bluestem Logistics,"Kansas City, MO","Denver, CO",501,2000,545.99,21.0
+Bluestem Logistics,"Kansas City, MO","Denver, CO",2001,10000,931.40,21.0
+Bluestem Logistics,"Memphis, TN","Dallas, TX",1,500,263.21,21.0
+Bluestem Logistics,"Memphis, TN","Dallas, TX",501,2000,447.46,21.0
+Bluestem Logistics,"Memphis, TN","Dallas, TX",2001,10000,763.31,21.0
+Bluestem Logistics,"Chicago, IL","Indianapolis, IN",1,500,158.88,21.0
+Bluestem Logistics,"Chicago, IL","Indianapolis, IN",501,2000,270.10,21.0
+Bluestem Logistics,"Chicago, IL","Indianapolis, IN",2001,10000,460.76,21.0
+Bluestem Logistics,"Tulsa, OK","Kansas City, MO",1,500,191.73,21.0
+Bluestem Logistics,"Tulsa, OK","Kansas City, MO",501,2000,325.94,21.0
+Bluestem Logistics,"Tulsa, OK","Kansas City, MO",2001,10000,556.01,21.0
+Bluestem Logistics,"Kansas City, MO","Des Moines, IA",1,500,162.75,21.0
+Bluestem Logistics,"Kansas City, MO","Des Moines, IA",501,2000,276.67,21.0
+Bluestem Logistics,"Kansas City, MO","Des Moines, IA",2001,10000,471.97,21.0
+Ironwood Carriers,"Dallas, TX","Kansas City, MO",1,500,326.00,19.25
+Ironwood Carriers,"Dallas, TX","Kansas City, MO",501,2000,554.20,19.25
+Ironwood Carriers,"Dallas, TX","Kansas City, MO",2001,10000,945.40,19.25
+Ironwood Carriers,"Kansas City, MO","St. Louis, MO",1,500,200.00,19.25
+Ironwood Carriers,"Kansas City, MO","St. Louis, MO",501,2000,340.00,19.25
+Ironwood Carriers,"Kansas City, MO","St. Louis, MO",2001,10000,580.00,19.25
+Ironwood Carriers,"Kansas City, MO","Omaha, NE",1,500,172.70,19.25
+Ironwood Carriers,"Kansas City, MO","Omaha, NE",501,2000,293.59,19.25
+Ironwood Carriers,"Kansas City, MO","Omaha, NE",2001,10000,500.83,19.25
+Ironwood Carriers,"Dallas, TX","Houston, TX",1,500,195.80,19.25
+Ironwood Carriers,"Dallas, TX","Houston, TX",501,2000,332.86,19.25
+Ironwood Carriers,"Dallas, TX","Houston, TX",2001,10000,567.82,19.25
+Ironwood Carriers,"Chicago, IL","Kansas City, MO",1,500,309.20,19.25
+Ironwood Carriers,"Chicago, IL","Kansas City, MO",501,2000,525.64,19.25
+Ironwood Carriers,"Chicago, IL","Kansas City, MO",2001,10000,896.68,19.25
+Ironwood Carriers,"Kansas City, MO","Denver, CO",1,500,349.10,19.25
+Ironwood Carriers,"Kansas City, MO","Denver, CO",501,2000,593.47,19.25
+Ironwood Carriers,"Kansas City, MO","Denver, CO",2001,10000,1012.39,19.25
+Ironwood Carriers,"Memphis, TN","Dallas, TX",1,500,286.10,19.25
+Ironwood Carriers,"Memphis, TN","Dallas, TX",501,2000,486.37,19.25
+Ironwood Carriers,"Memphis, TN","Dallas, TX",2001,10000,829.69,19.25
+Ironwood Carriers,"Chicago, IL","Indianapolis, IN",1,500,172.70,19.25
+Ironwood Carriers,"Chicago, IL","Indianapolis, IN",501,2000,293.59,19.25
+Ironwood Carriers,"Chicago, IL","Indianapolis, IN",2001,10000,500.83,19.25
+Ironwood Carriers,"Tulsa, OK","Kansas City, MO",1,500,208.40,19.25
+Ironwood Carriers,"Tulsa, OK","Kansas City, MO",501,2000,354.28,19.25
+Ironwood Carriers,"Tulsa, OK","Kansas City, MO",2001,10000,604.36,19.25
+Ironwood Carriers,"Kansas City, MO","Des Moines, IA",1,500,176.90,19.25
+Ironwood Carriers,"Kansas City, MO","Des Moines, IA",501,2000,300.73,19.25
+Ironwood Carriers,"Kansas City, MO","Des Moines, IA",2001,10000,513.01,19.25
+Red Mesa Transport,"Dallas, TX","Kansas City, MO",1,500,322.74,22.75
+Red Mesa Transport,"Dallas, TX","Kansas City, MO",501,2000,548.66,22.75
+Red Mesa Transport,"Dallas, TX","Kansas City, MO",2001,10000,935.95,22.75
+Red Mesa Transport,"Kansas City, MO","St. Louis, MO",1,500,198.00,22.75
+Red Mesa Transport,"Kansas City, MO","St. Louis, MO",501,2000,336.60,22.75
+Red Mesa Transport,"Kansas City, MO","St. Louis, MO",2001,10000,574.20,22.75
+Red Mesa Transport,"Kansas City, MO","Omaha, NE",1,500,170.97,22.75
+Red Mesa Transport,"Kansas City, MO","Omaha, NE",501,2000,290.65,22.75
+Red Mesa Transport,"Kansas City, MO","Omaha, NE",2001,10000,495.82,22.75
+Red Mesa Transport,"Dallas, TX","Houston, TX",1,500,193.84,22.75
+Red Mesa Transport,"Dallas, TX","Houston, TX",501,2000,329.53,22.75
+Red Mesa Transport,"Dallas, TX","Houston, TX",2001,10000,562.14,22.75
+Red Mesa Transport,"Chicago, IL","Kansas City, MO",1,500,306.11,22.75
+Red Mesa Transport,"Chicago, IL","Kansas City, MO",501,2000,520.38,22.75
+Red Mesa Transport,"Chicago, IL","Kansas City, MO",2001,10000,887.71,22.75
+Red Mesa Transport,"Kansas City, MO","Denver, CO",1,500,345.61,22.75
+Red Mesa Transport,"Kansas City, MO","Denver, CO",501,2000,587.54,22.75
+Red Mesa Transport,"Kansas City, MO","Denver, CO",2001,10000,1002.27,22.75
+Red Mesa Transport,"Memphis, TN","Dallas, TX",1,500,283.24,22.75
+Red Mesa Transport,"Memphis, TN","Dallas, TX",501,2000,481.51,22.75
+Red Mesa Transport,"Memphis, TN","Dallas, TX",2001,10000,821.39,22.75
+Red Mesa Transport,"Chicago, IL","Indianapolis, IN",1,500,170.97,22.75
+Red Mesa Transport,"Chicago, IL","Indianapolis, IN",501,2000,290.65,22.75
+Red Mesa Transport,"Chicago, IL","Indianapolis, IN",2001,10000,495.82,22.75
+Red Mesa Transport,"Tulsa, OK","Kansas City, MO",1,500,206.32,22.75
+Red Mesa Transport,"Tulsa, OK","Kansas City, MO",501,2000,350.74,22.75
+Red Mesa Transport,"Tulsa, OK","Kansas City, MO",2001,10000,598.32,22.75
+Red Mesa Transport,"Kansas City, MO","Des Moines, IA",1,500,175.13,22.75
+Red Mesa Transport,"Kansas City, MO","Des Moines, IA",501,2000,297.72,22.75
+Red Mesa Transport,"Kansas City, MO","Des Moines, IA",2001,10000,507.88,22.75
